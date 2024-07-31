@@ -22,7 +22,9 @@
      19. [[Rose Sagefairy]]
      20. [[Sire the Resigned]]
      21. [[Cay Nigh]]
-     22. [[Cat Fireknuckle]]
+     22. [[Sune Foxend]]
+     23. [[Blair Foxend]]
+     24. [[Cat Fireknuckle]]
 
 2. [[items/brewing items]]
      1. [[dragon's brew]]
