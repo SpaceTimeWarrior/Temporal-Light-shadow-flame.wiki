@@ -1,3 +1,5 @@
+this is a list of races for the game most is imported from Jem of twilight, but some new ones are added for this game.
+
 1. [[Demon non hell]]
 2. [[Fire Elemental]]
 3. [[Forest Fairy]]
