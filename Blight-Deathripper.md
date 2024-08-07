@@ -3,6 +3,7 @@
 General Information
 =====
 name: Blight Dark deathripper
+
 Real name: Crystal Light Lightbringer
 
 Age: 20
