@@ -29,6 +29,7 @@
 2. [[items/brewing items]]
      1. [[dragon's brew]]
      2. [[fox berry]]
+     3. [[succubus oil]]
 
 3. [[races]]
      1. [[Demon non hell]]
