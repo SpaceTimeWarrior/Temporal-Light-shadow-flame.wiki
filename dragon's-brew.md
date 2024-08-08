@@ -2,6 +2,8 @@ Name: dragon's brew
 
 physical appearance: it is a potion that is glowing a deep blue (almost navy blue).
 
+potion type: permanent DNA change
+
 in game icon:![dragon's brew icon](https://github.com/SpaceTimeWarrior/Temporal-Light-shadow-flame/blob/main/wiki%20images/water%20dragon%20icon.PNG)
 
 effects: transforms the user into a dragon of a preset element. if the user is a descendent of Homo-Magica (most races) the transformation is permanently added to their DNA. what determines their phenotype is if you are holding an elemental stone of the same element of the race in question. (there is a null element stone which is basically plastic). if the user is not a descendent of Homo-Magica (human) the transformation lasts 1 hour and does not alter the DNA strand.
