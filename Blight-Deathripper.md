@@ -135,7 +135,7 @@ medium able to cast most of her spells nonverbally. (same people trained her as 
 
 medium battle tactics (trained by [[pyre deathripper]], [[dark lightsbane]], and [[forge doublefire]]).
 
-medium knowledge on torture methods (trained by bright signet)
+medium knowledge on torture methods (trained by [[bright signet]])
 
 medium able to delay spells of enemies (unwillingly trained by [[cedric burnfeather]] when she was age 7 in which she was at the same level as a solar council member after disclosing several things unwillingly he was able to escape)
 
