@@ -115,6 +115,31 @@ basic blacksmithing
 
 basic cooking
 
+combat skills
+=====
+these skills where explicitly trained by both her parents (when they were still alive) and members of jem's secret service in which all but one publicly resigned [[Sire the Resigned]] is the only one that stays with brier as a double agent
+
+advanced first aid (trained by [[berry sagefairy]])
+
+advanced swordsmanship (trained in both noble methods and not so noble methods. trained by [[Sire the Resigned]] and [[cay neigh]])
+
+advanced marksmanship (trained in most conventional firearms. trained by [[Sire the Resigned]] and training programs made by her father)
+
+advanced combat magic (trained by [[pyre deathripper]] and Jem's combat magic book (she mastered all spells in the book) this book was made in case something happened to her (witch something did))
+
+medium able to tell lies and be able to tell if someone is lying (this is talking about without magic. trained by [[bright signet]])
+
+medium military hand to hand combat. (Skilled in most physical combat. trained by all of Jem's secret service and Jem's combat magic book)
+
+medium able to cast most of her spells nonverbally. (same people trained her as combat magic)
+
+medium battle tactics (trained by [[pyre deathripper]], [[dark lightsbane]], and [[forge doublefire]]).
+
+medium knowledge on torture methods (trained by bright signet)
+
+medium able to delay spells of enemies (unwillingly trained by [[cedric burnfeather]] when she was age 7 in which she was at the same level as a solar council member after disclosing several things unwillingly he was able to escape)
+
+medium able to plant tactics subconsciously (this is forcibly implanting a battle tactic in real time unwillingly trained by [[cedric burnfeather]] when she was age 7)
 
 Bio
 =====
