@@ -53,7 +53,7 @@ advanced earth magic (basically similar to creating terrain in a level editor)
 
 advanced mind magic (max rad. 8 light years)
 
-advanced anti-mind magic (attempts to use mind magic likely will cause the caster's head to explode)
+advanced anti-mind magic (attempts to use mind magic likely will cause the caster's head to explode. this only happens if the mind magic was intentional. otherwise, they will get an image of the user nude and doing inappropriate acts this scales for age as if they are a child it is censored)
 
 advanced anti body manipulation (ex. someone can't turn her into a bug and squish her)
 
