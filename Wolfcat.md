@@ -3,21 +3,33 @@
 Basic Information
 =====
 Average height: 4-6 ft., 1.2192- 1.8288 m
+
 Average weight: 100-200lbs.
+
 Average lifespan: 250 Years
+
 Heritage: [[Homo-magica]] with canine/vulpine(foxes) and feline ancestry
 
 Sensory information of note
 =====
-if different from human place here
+if different from human place here (this also takes into account this assumes a normal canine and feline hybrid. any elemental or vulpine features may replace the values below)
+
 Vision organ: eyes
+
 vision type: Deuteranopia
+
 hearing organ: ears
+
 hearing sensitivity: Dog like
+
 smell organ: nose
+
 smell sensitivity: dog like
+
 taste organ: snouted mouth with teeth
+
 taste sensitivity: normal
+
 sensitive touch areas: their tail is very sensitive (some would rather die than damage it)
 
 Colors and Patterns
@@ -25,30 +37,45 @@ Colors and Patterns
 
 (first is most dominant last most recessive)
 Common fur colors: brown, (almost black) dark grey.
+
 Uncommon fur colors: White, blonde, blood red, purple, green.
+
 Brown, dark grey, red and purple are dark fur, the rest are light fur.
+
 (Dark fur) pattern colors: none, light grey, white
+
 (Light fur) pattern colors: none, cherry red, purple, brown
+
 Common eye color: blue, orange, yellow, green, red.
+
 Rare eye color: dichromatic, black, white, brown.
 
 Physical Description
 =====
 Body forms: 2, one daytime and one nighttime form
+
 Body shape: Humanoid
 
 Daytime Form
 ----
 Foot type: Bipedal. human like with feline paw padding underneath.
+
 hand type: human like: but with 3 fingers and a thumb with canine paw padding underneath
 Retractable claws on both hands and feet.
+
 Tail length: about 1/3 body height
+
 Tail strength: same or stronger than their arms.
 Average female (physical) strength: similar to a human male.
+
 Torso and abdomen: same as human but have long fur and a section for the tail to attach to
+
 Sexual dimorphism: same as a human.
+
 Base head size: similar to human relative to body size)
+
 Ear type: cat ears
+
 Mouth/nose: snout similar to a dog,
 Has a section of long fur in the same area where hair normally is on a human and their color may be brighter or darker than the base fur color.
 
