@@ -67,3 +67,9 @@ History
 =====
 this race is extinct and is a origin race that all monsters originate from
 first separated from humanity at 3000 B.C in any timeline with monsters in it.
+
+scientific names
+=====
+scientific name: Homo magica
+
+rough translation: human magical
