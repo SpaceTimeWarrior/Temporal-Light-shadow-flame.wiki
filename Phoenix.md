@@ -75,3 +75,15 @@ Magical differences in society
 -----
 Regardless of race females have to be scanned of magic power every 4 years and males every 6 years. This starts from their first year of puberty or the first magic used whichever comes first. The timer is reset if serious medical procedures have been done (in which case it is done automatically) or is brought into court as all that come into court whether they are jury, defendant, judge, etc. must have their magic screened. This is intended to detect mental magic users and to put detectors on those users (for obvious reasons) and because a magic power scan is done it is reset. This scanning is put in place because some societies have magic duels for power, and this is used to detect necessary handicaps (if allowed).
 Average puberty ages: female 10 years, male 13 Years
+
+scientific names
+=====
+scientific name: homo ignis elementaris avemidae
+
+rough translation: human flame elemental bird
+
+in theory an ice variant exists however it is unknown if it even exists while theoretically possible no artificially generated ice phoenixes have lasted long enough to reach puberty, and none have naturally been discovered to exist. below is the general name if it does exist (but the person to discover it may override this).
+
+scientific name: homo glaciem elementaris avemidae
+
+rough translation: human ice elemantal bird
