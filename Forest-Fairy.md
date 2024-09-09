@@ -47,3 +47,11 @@ same as human but heavy metal elements like iron should not be in high quantitie
 Society and culture
 =====
 same as [[Homo magica]]
+
+Scientific names
+=====
+since this type has multiple subspecies depending on the creature base it uses (insert the name of the animal used in parenthesis)
+
+scientific name: homo silva (type) mediocrisi
+
+rough translation: human forest (type) fairy
