@@ -144,4 +144,4 @@ Monsters or any race not human are generally not considered an adult until age 2
 scientific names
 =====
 since this is a hybrid classification names from both races are joined together with same names only shown once. the dominant race (genetically not phenotypically) will be first
-an example is [[jem wolfsbane]] who is a hybrid of [[kitsune]] and [[shadowcat]] their scientific name is homo magica brunus volpidae umbra felidae
+an example is [[jem lightbringer]] who is a hybrid of [[kitsune]] and [[shadowcat]] their scientific name is homo magica brunus volpidae umbra felidae
