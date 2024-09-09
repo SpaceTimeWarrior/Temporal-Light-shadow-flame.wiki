@@ -43,3 +43,9 @@ same as humans but cannot have cold or watery foods without risking damage. can 
 Society and culture
 =====
 same as [[Homo magica]]
+
+Scientific names
+=====
+scientific name: homo magica ignis elementaridae
+
+rough translation: human magica flame elemental
