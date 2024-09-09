@@ -17,3 +17,9 @@ neutral
 negatives
  * you can't heal damage anywhere near as quick, this can take months for a simple cut to heal.
  * body parts may just fall off.
+
+scientific names
+=====
+(original race name will be in parenthesis)
+
+scientific name:homo magica (race) inmortui
