@@ -139,3 +139,10 @@ Magical differences in society
 Regardless of race females have to be scanned of magic power every 4 years and males every 6 years. This starts from their first year of puberty or the first magic used whichever comes first. The timer is reset if serious medical procedures have been done (in which case it is done automatically) or is brought into court as all that come into court whether they are jury, defendant, judge, etc. must have their magic screened. This is intended to detect mental magic users and to put detectors on those users (for obvious reasons) and because a magic power scan is done it is reset. This scanning is put in place because some societies have magic duels for power, and this is used to detect necessary handicaps (if allowed).
 Average puberty ages: female 6 years, male 10 Years
 Monsters or any race not human are generally not considered an adult until age 21.
+
+scientific names
+=====
+there are a few different fox types used as a base most use a color as a base (enter the color in the parenthesis)
+scientific name: homo magica (color) volpidae
+
+rough translation human magical (color) fox
