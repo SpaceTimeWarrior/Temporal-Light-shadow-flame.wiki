@@ -65,3 +65,10 @@ there is no known magic restriction on what type of magic could be used by them.
 
 History
 the only notable bit of history known about shadowcats are that [[Garnet Wolfsbane]]'s father killed Pearlite's parents. then forced the marriage of Garnet and Pearilite. It is unclear as to why, but many believe that this was to legitimize the Wolfsbane name. many theorize the reason why pearlite does not fight back is to protect the few Foxend family members that still exist and later to protect Jem and Brier. Pearlite does love Garnet though but does have the taint of the above incident.
+
+scientific names
+=====
+since the nature of shadow cats being unclear a singular name exists however most that do have this species either don't wish to be classified or have too many other types that their features may be unclear if it is due to the other races.
+scientific name: homo umbra felidae
+
+rough translation: human shadow cat
