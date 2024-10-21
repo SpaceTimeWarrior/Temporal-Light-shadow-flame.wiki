@@ -50,7 +50,7 @@ advanced ice magic-he is able to freeze and thaw his own magic at will and can s
 
 medium steam magic-he is also able to boil his own magic at will. and if an object was inside water magic when he does it it can give a instant 2nd degree burn
 
-basic blood magic-he can use blood magic to control another's actions that is not using magic. note the victums of this spell can still freely think and may not work if the target does not have much blood. He HATES using this and will try any other method than using this
+basic blood magic-he can use blood magic to control another's actions that is not using magic. note the victims of this spell can still freely think and may not work if the target does not have much blood. He HATES using this and will try any other method than using this
 
 non-magic abilities
 =====
