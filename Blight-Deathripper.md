@@ -10,7 +10,7 @@ Age: 20
 
 Birthday: May 13th
 
-parents: [[Flare Lightbringer]], [[Jem Lightbringer]], ([[Pyre Deathripper]] raised her after her parents died)
+parents: [[cumulo Lightbringer]], [[Jem Lightbringer]], ([[Pyre Deathripper]] raised her after her parents died)
 
 allies: ([[Bright Signet]] presumed dead), [[Pyre Deathripper]], [[dark Lightsbane]], [[Berry Sagefairy]], [[Sire the Resigned]], [[Rose Sagefairy]], [[Cay Nigh]]
 
