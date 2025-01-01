@@ -12,16 +12,23 @@ Heritage: [[Homo-magica]] and avian, and [[Fire elemental]]
 Sensory information of note
 =====
 if different from human place here
+
 hearing organ: ears (they are built into the skull and are usually covered)
+
 hearing sensitivity: very high
+
 smell organ: beak
+
 smell sensitivity: normal
+
 taste organ: beak
+
 taste sensitivity: normal
 
 Colors and Patterns
 =====
 (first is most dominant last most recessive)
+
 feather color: red, yellow, blue
 
 eye color: yellow, orange, green, grey
