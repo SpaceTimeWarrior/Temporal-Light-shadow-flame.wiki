@@ -39,4 +39,4 @@ Primary magic specialty(s): fire, ice(secretly)
 
 Bio
 =====
-she has been [[Jem Wolfsbane]]'s friend since Jem was a child. and she was the librarian at the school Jem attended. she has acted more like a mother to Jem more than Jem's mother [[Pearlite Wolfsbane]]. by the time of the game's events she has long since dead presumed to be murdered by [[blight deathripper]] but, there is no evidence of it.
+she has been [[Jem Lightbringer]]'s friend since Jem was a child. and she was the librarian at the school Jem attended. she has acted more like a mother to Jem more than Jem's mother [[Pearlite Wolfsbane]]. by the time of the game's events she has long since dead presumed to be murdered by [[blight deathripper]] but, there is no evidence of it.
