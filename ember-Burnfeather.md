@@ -9,7 +9,7 @@ Birthday: December 20th
 
 children: [[peryil burnfeather]]
 
-allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]],[[Pyre Deathripper]]
+allies: [[Cedric Burnfeather]],[[Jem Lightbringer]],[[Pyre Deathripper]]
 
 
 
