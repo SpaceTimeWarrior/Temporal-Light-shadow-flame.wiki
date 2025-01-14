@@ -10,7 +10,7 @@ children: [[peryil burnfeather]]
 
 allies: [[Brier Wolfsbane]]
 
-adversaries: [[Flare Lightbringer]],[[thunder Lightbringer]],[[blight deathripper]]
+adversaries: [[Cumulo Lightbringer]],[[thunder Lightbringer]],[[blight deathripper]]
 
 physical description
 ====
